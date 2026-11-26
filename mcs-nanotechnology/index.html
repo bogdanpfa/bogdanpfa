@@ -1,3 +1,6 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="MCS Nanotechnology Iași — tratamente nano profesionale pentru sticlă, inox, lac auto și lemn. Produse de origine germană. Efect lotus, hidrofob, auto-curățare.">
@@ -18,39 +21,12 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Fonturi locale — fără request Google */
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/021dc841.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/4bb9bb62.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/97bfbb2e.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
 /* latin-ext */
 @font-face {
   font-family: 'Exo 2';
   font-style: italic;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/3d20ee7f.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -59,43 +35,16 @@
   font-family: 'Exo 2';
   font-style: italic;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/b2fde082.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(fonts/adf0c6b3.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(fonts/46be120e.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(fonts/7a55bee4.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
 /* latin-ext */
 @font-face {
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 300;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/5a1f43bc.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -104,43 +53,16 @@
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 300;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/32270d5c.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/adf0c6b3.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/46be120e.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/7a55bee4.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
 @font-face {
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/5a1f43bc.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -149,43 +71,16 @@
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/32270d5c.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(fonts/adf0c6b3.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(fonts/46be120e.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(fonts/7a55bee4.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
 @font-face {
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 600;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/5a1f43bc.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -194,43 +89,16 @@
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 600;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/32270d5c.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(fonts/adf0c6b3.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(fonts/46be120e.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(fonts/7a55bee4.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
 @font-face {
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 700;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/5a1f43bc.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -239,43 +107,16 @@
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 700;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/32270d5c.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url(fonts/adf0c6b3.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url(fonts/46be120e.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Exo 2';
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-  src: url(fonts/7a55bee4.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
 @font-face {
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 800;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/5a1f43bc.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -284,61 +125,16 @@
   font-family: 'Exo 2';
   font-style: normal;
   font-weight: 800;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/32270d5c.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(fonts/87da16d0.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(fonts/a0d531f0.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* greek-ext */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(fonts/27d1c4d9.woff2) format('woff2');
-  unicode-range: U+1F00-1FFF;
-}
-/* greek */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(fonts/53bf401a.woff2) format('woff2');
-  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(fonts/62a59df6.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
 @font-face {
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 300;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/7ee8efc7.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -347,61 +143,16 @@
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 300;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/263ee033.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/87da16d0.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/a0d531f0.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* greek-ext */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/27d1c4d9.woff2) format('woff2');
-  unicode-range: U+1F00-1FFF;
-}
-/* greek */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/53bf401a.woff2) format('woff2');
-  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(fonts/62a59df6.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
 /* latin-ext */
 @font-face {
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/7ee8efc7.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -410,61 +161,16 @@
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/263ee033.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-/* cyrillic-ext */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(fonts/87da16d0.woff2) format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(fonts/a0d531f0.woff2) format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* greek-ext */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(fonts/27d1c4d9.woff2) format('woff2');
-  unicode-range: U+1F00-1FFF;
-}
-/* greek */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(fonts/53bf401a.woff2) format('woff2');
-  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(fonts/62a59df6.woff2) format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
 /* latin-ext */
 @font-face {
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 600;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/7ee8efc7.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
@@ -473,12 +179,14 @@
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 600;
-  font-display: swap;
+  font-display: optional;
   src: url(fonts/263ee033.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 </style>
+</head>
+<body>
 
 <style>
 /* ================================================================
@@ -1082,6 +790,21 @@ section { padding-block: 5.5rem; }
   inset: 0;
   background: radial-gradient(ellipse at 50% 50%, rgba(0,195,255,.1) 0%, transparent 65%);
 }
+.yt-play-btn {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%,-50%);
+  width: 68px; height: 48px;
+  background: rgba(255,0,0,.88);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; color: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,.5);
+  transition: transform .2s, background .2s;
+  pointer-events: none;
+}
+.yt-lazy:hover .yt-play-btn { background: #ff0000; transform: translate(-50%,-50%) scale(1.08); }
+.yt-lazy:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 /* Grid lines */
 .video-thumb::before {
   content: '';
@@ -1305,8 +1028,9 @@ footer {
   font-family: var(--f-head);
   letter-spacing: .04em;
 }
-footer a { color: var(--fg-low); text-decoration: none; }
+footer a { color: rgba(222,238,248,0.52); text-decoration: none; }
 footer a:hover { color: var(--accent); }
+footer p { color: rgba(222,238,248,0.48); }
 .footer-anpc {
   display: flex;
   align-items: center;
@@ -1673,7 +1397,7 @@ footer a:hover { color: var(--accent); }
 
 <!-- ════════════════════════════════ NAV ════════════════════ -->
 <nav id="nav">
-  <a class="nav-logo" href="#home"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gODIK/9sAQwAGBAQFBAQGBQUFBgYGBwkOCQkICAkSDQ0KDhUSFhYVEhQUFxohHBcYHxkUFB0nHR8iIyUlJRYcKSwoJCshJCUk/9sAQwEGBgYJCAkRCQkRJBgUGCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQk/8AAEQgAZAC5AwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A+qaKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKwPFXjKx8LRIsoM93L/qrdGAJ5A3MTwqgkZZsAZ5NAG/RXmN38XNQ0eCXUb/AEzRb/TbYb7v+xdXW6ubOPjMjxFFyoyM7WOOvSvRdM1Oz1rTrbUtPuEuLS6jWaGVOjowyDTaaAs0UUUgCiiigAooooAKwdS8e+FdHuGt7/xBptvMpw0bTruU+47V5f8AH34lXelyp4U0a4eCWSMSXs8TYcK33YwRyMjk+xA7muc8Mfs5a1rGnR3uq6nFpDTKHW38gyyAH+/8yhT7c1rGmrc0nYhyd7I+g9K1zS9cgM+l6ha30QOC0EocA++OlT3l9a6dbvc3tzDbQIMtLK4RV+pNfK/iHwl4r+C2t2upW93+7ZsQ3lvkRy458uRfcD7pyCOh44LzUPFnxz8VJbRKAiqGWAORb2iDgufUk9+Sc4FV7Fbp6C5+ltT6Lh+JPg2efyI/E2kmQnAH2lRk/UnFdGjrIodGDKRkEHINfPl5+zHqcdiZLTxDa3F0Fz5MluY0J9A+4/yrP+EnjnVvAnitfCOvGWOxln+zNBMcmzmJwpX/AGScA445DD3Tppq8GPmfU+lKKK85+M3xKk8CaRFaaaV/ta/DCJmGRAg6yEdzzgA8Z+mKyjFydkU3bU7bVfEOj6GqtqmqWViG6faJlTP0yah03xb4f1mbyNO1vTrub/nnDcKzfkDmvmnwh8KfFPxM8zW7i6ENvKx/029Znedu+0dSB0zwPTpWh4p+AHiXw1aNqWm3UWqpB87LboyTqB/Eq85/A5rb2UNm9SOZ72PpyiuQ+Flt4ptfCVuniucS3Z5jD5MyR9hI3dv5DAOTWh488THwf4S1HWkjWWW3j/dI3RnJCrn2yRmseXWyLvpc1r7UrLS4TPf3lvaRDq80gRfzNZMPj/wlcSLHF4l0h3bgKLtOf1r5d0XTPEfxd8VfZZtS+0Xjo0zzXTnZEgIztUdOowoFd3c/sx6ssG631+xlmwSUeBlUn0zk/wAq2dKMdJMjmb2R9Co6SoHRlZW5DKcg18/eJdRbUbb4wx6kNl/Yxwwxox5W2yWVl9iNhP0FUPAUfxC+G/iyLTZdL1O40ozrDcxRxvLb7WI/eRsBgYznIxnGD7e0+LPh7pXiudb8y3em6qkXkpqNi4Sby85MbZBWRM/wuCKlx5GXGVzxnRNJjTWrWPxXaabbeT4caTR7q0tjHHqEUlusyRyuTjeoYkqeT97IHFeqfBDR7jQvhfodjceYMRvJGsgwwiaRmTP/AAEg/jU1h8N3dlPiTxLqviKJelrcrFFbn03RxqN30Jx7V2gGBgdKmUr6DCiiioAKKKKACiiigD5k1aJdS/aI8q5xIn9qxDDDIIVFIH6Cvpuvme4/5OO/7iy/+gCvpitqvT0Ih1OF+NtrFdfDPWPNQMYljlQkcqwkXBH6j8TXH/sx2sS6Lrd2F/fPdJEW/wBlUyB+bGu2+M3/ACTPXf8Arkv/AKGtcf8Asyf8i1rH/X8P/Ra0L+GwfxHslfMP7Q6ra/ERZ4FEcps4ZGZerMCwBPvgAfgK+nq+Yv2j/wDkfk/68I//AEJ6KHxBU2Ppm3YvBE7clkBP5V8z/tHPIfH8auW2rp8Wz2G584/Gvpe0/wCPWH/cX+VeXfHb4cXfi3T7fWdIiM2o6erK8C/enhJzhfVlOSB3ye+KVKSUtRzV0ejeHYbW30DTYrEKLVLWIQ7emzaMfpWhXzL8O/jnf+DLBNF1exfULK3+SIq2yaAf3OeCB2BwR+QGz4q/aTuLywa38OabJYTOMG6umV2j/wB1RkZ9z+VN0ZXEpqx9A1n6/olp4k0W80i+Utb3cRifacEZ6Ee4OCPpWP8ADjxPqPi7wrbanqmly6fcv8pDDCzAAfvEB5Cn3/UYJ0fF0Gs3Hhy/Tw/dfZtVEZa2fapBcc7fmBHOMfjWVrOxW6PnPWvg/wCOvA+pi90Vbi9SIkw3mnMRKB7pncDjrjIqKT4g/FjR83F1c6xEkf3jc2I2D65StXQfj14t8M6lc2nii2bUsEK8MqLbzQMOuMLz9CPTBrp179prS2tZBa+Hr15iMKs8iBD9cZOPwrrfP1VzLToyb4a/Hs+INSt9F8R20NvdXDCOC7g4jdz0VlP3SegIOCT2r2avj34eeGNS8Y+MbQWNuViiukubmWMbY7dA+44PY9lH/wBevsKsa0VF6Fwba1CiiisSwooooAKKKKACiq95qFrYR+ZczpEO2TyfoOprAuvGe8smn2jykfxuPy4H9cVwYzNMLhNK07Ptu/uWoDm+HHhZvEX/AAkZ0pTqvmif7R5r534xnG7HT2roZrmC3GZpo4x/tMBXEz3PiTUSwKXij+6iGMf0z+ZqqvhzV5iSbSTceSXIFeBiOKaz/wB2ws5ebTX5J/oL0Ol1678N63plxpmpzRXVpOoEkajjvGc9V9x2NZfh3/hD/BlpLb6DbPbxTyeZIibyS2MZ+c+grPHhfV2JzZke5df8ajbw7qqnH2GU/TFeXV4kzv7OFsv8M3/kI6oeM9MJAxOPcoOP1rA8Q6D8P/GGore61Zi6uREIhIxlQBASQPlIHc1lyadexZ8y0uFwcZMbAZ/Lmq5BzjvnFcMuM8zov95TivVSX6gz0u11bTZlVILyAgDAUvg46dDzVtnVULk/KOcjmvKantr+6s/+Pe4li9lYgflXZh+PNbV6PzT/AEf+Y7m3r3hz4c+KrhpNUj0aa6/ilWdY5T9WUgn8aXRPhf4A0m4S5sNIsZZQQyPLIZ8H1G4kVQfxBNcx+VqFrZahH3FxCrZqjPpfgy/P+leFLWInOWtWMZHpjbjmvocPxhltVWdRx8mn+l1+ItD1EFeikfQUtePt4L8FEb7c69YOeNtvdZA98knNLH4K0RADb+MfFFq3vNnH5Cu+OeZdLavH70O56Pr3g7w/4nA/tjSLS9YDAeSMb1Hsw5H51zsHwQ8A28wlXQVcg52yTyOv5FsVzDeErCPn/hNPFUhPdJcfzNOHhvSUUH/hI/GEuTyn2wLTef5fBf7xH7/8g0PVdO0yw0a1W00+0t7O3XpHCgRR+ApZ9TsbZ1Sa8t43b7qtIAT9BXmI0bwtHnfpt/qJAGGv76R8n3XOK3tHmuIgYtA0GxsoyesMAUfi3Arl/wBZcvlLkpSc5doxbf5Bc7kHIBHQ0Vi22kajP82p6nK2f+WUDbB+JGDWvFEkEYjjUKg6AV6uHrTqrmlBx9bX/C/5jH0UUV0AFIw3KRkjPGR1paKAMybS4LYeZb6cl3cH+KeTv7s2T37A1nXFn4wuV2213pmlpjAVLd7hlHsSVH/jtdJWT4guNTjSyt9K2pNdXAie4eEyrboEZixUEddoUZIGWHXoZp04Q+BJAc3N4E8U3qj7V8QdRB9La2SIfoapP8J9XkJLeP8AXz6Ycj+TVoWeteMorKWa6s4Lq4ksriaGGO1eLypYnCqpyx3bw24Dg/KcdeJNF1vWNSubdJ4p5YotR8v7SbGW18yI2zNkox4Af5cng8d61sxXMf8A4VHrI5X4ga7ntl3/APi6fH8O/GtsS0HxFvGYcASwbh+rGu71u5vLPR724063FzeRQO8MJ/5aOAcD865lPFGqWml2l7Kl3qEbySxyvFpE0MinZlP3JJbG4Y3dOR064K7C5BbaN8S7FePEujX2O1zaFc/iuKvo/i5hs1TQNBv0xgtb3TKf++XQ/wDoVM03UvFs8GoXF1awpNY2ypHZCEr9ruPIV2IkLY2722ADP3Tz6Yr6h4g8QpbW5N4Gt9Ts5FvV0yW2+Uq5cGOTOQpGC3T5h3GSnBSVpWsFzpYtBs9UVjPpNzpkv/XRCD9NrEfmBVK78DzKSbW5Rx6SDaR+I611NteQXbTpDJva3k8qUYI2vgHH5MPzrn/E994liubgaILdI7W2SUCa1eb7S7ORsBVhjaFzxkncOmOfFxXDuX4r46ST7rR/h+oGHL4X1aLP+il+nKMD/Wqx0bUgxX7Dc5H/AEzOPzrZvtZ8S6faSQTYLw34ge/h06SUGEwhw4hViT85EZIJAwT9LnhjUtW1O/juL+zmtkl0u3kcPG6ATF5NwCseDgA46jIyeteHV4Ewb1hUkvuf6AOYTSr+QkLZztj0Q0+LQ9TmBKWNxx6oV/niuo8d6trOjaPHc6Jb+fP56rIot3mYJg5wq98gdeOaxdZ1DVZtc8Nzpp9558awPcKYmEREzbJBhQ3zRjLHcwC8H5qinwFht5VZfh/kDGw+EdVlPzQpEPV3H9M1o23gZyQbm7AHdY1z+p/HtT7e/wDEK+IIjL5slhNfz2ph+zbVihWIumu7ryy7ck4O4DGRk4VlNrR07xR9lF/befGt7bzCFjPHIxbfEAVwSAo+VQcbjySRXpYfg3LaWsouXq/8rAdnZ+GNMs8EQecw/il+b9OlaiqFACgADoBXJ6xq+r276iWT3LgRW7WyfZdy3jM5Egkbb8mFwf4cZycjgXtL1HUJfFGp2Vz50lqiq8DrCUijHAKMxAJckk5BII9COffoYSlh48tGKivJWHc36KKK2GFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAIFC5wAMnJxS0UUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAf/Z" alt="MCS Nanotechnology" style="height:38px;display:block;background:#fff;border-radius:7px;padding:4px 8px;"></a>
+  <a class="nav-logo" href="#home"><img src="data:image/jpeg;base64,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" alt="MCS Nanotechnology" width="150" height="38" style="height:38px;display:block;background:#fff;border-radius:7px;padding:4px 8px;"></a>
   <ul class="nav-links">
     <li><a href="#nano">Nano-tehnologia</a></li>
     <li><a href="#lotus">Efectul Lotus</a></li>
@@ -1691,6 +1415,7 @@ footer a:hover { color: var(--accent); }
 </nav>
 
 <!-- ════════════════════════════════ HERO ═══════════════════ -->
+<main id="main-content">
 <section class="hero" id="home">
   <canvas id="canvas-hero" aria-hidden="true"></canvas>
   <div class="hero-inner">
@@ -1886,15 +1611,9 @@ footer a:hover { color: var(--accent); }
     <h2 class="s-title rv rv-d1">Vezi nano-tehnologia în acțiune</h2>
     <p class="s-body rv rv-d2">Demonstrații reale ale efectului hidrofob și ale produselor noastre nano.</p>
     <div class="video-card rv rv-d3">
-      <div class="video-thumb" style="cursor:default;">
-        <iframe
-          src="https://www.youtube.com/embed/jSlHfgJ8BBE"
-          title="Demonstrație efect hidrofob nano-tratament MCS Nanotechnology"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-          style="position:absolute;inset:0;width:100%;height:100%;border:none;"
-        ></iframe>
+      <div class="video-thumb yt-lazy" id="yt-lazy" data-id="jSlHfgJ8BBE" style="cursor:pointer;" role="button" tabindex="0" aria-label="Redă video demonstrație nano-tratament">
+        <img src="https://i.ytimg.com/vi/jSlHfgJ8BBE/hqdefault.jpg" alt="Demonstrație efect hidrofob nano-tratament MCS Nanotechnology" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:none;">
+        <div class="yt-play-btn" aria-hidden="true">▶</div>
       </div>
       <div class="video-meta">
         <div>
@@ -2312,4 +2031,27 @@ footer a:hover { color: var(--accent); }
   });
 })();
 
+/* ── YouTube lazy load ── */
+(function() {
+  var el = document.getElementById('yt-lazy');
+  if (!el) return;
+  function loadYT() {
+    var id = el.dataset.id;
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    iframe.title = el.getAttribute('aria-label') || 'Video YouTube';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    iframe.allowFullscreen = true;
+    iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:none;';
+    el.innerHTML = '';
+    el.appendChild(iframe);
+    el.style.cursor = 'default';
+  }
+  el.addEventListener('click', loadYT);
+  el.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') loadYT(); });
+})();
+
 </script>
+</main>
+</body>
+</html>
